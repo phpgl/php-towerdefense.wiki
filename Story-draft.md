@@ -11,3 +11,12 @@ But you survive the crash landing in the wasteland of Brorock near some old rema
 Will you manage to survive against the hordes of bandits on Brorock who are only too happy to take possession of your energy containers? Can you hold out until the rescue team arrives and you can leave the damned hell of Brorock?
 
 Defend yourself against the waves of attackers with the last remaining defensive weapons from your ship and what the ruins of Brorock's abandoned cities can provide. Fortunately, you have some clever engineers on board who can make some useful things out of the last scrap...
+
+## Some imagery to set the scene 
+
+![mario_deluna_Imagine_a_crew_of_space_travelers_crashed_on_a_dan_ef7bf748-b0c8-42bc-b400-27022bad0a36](https://user-images.githubusercontent.com/956212/215575449-9e152a79-44fc-4013-8805-8fb57e668b91.png)
+
+![mario_deluna_a_crew_of_space_travelers_crashed_on_a_dangerous_w_fe408b0d-b618-4b3e-bd0d-b1126245a08b](https://user-images.githubusercontent.com/956212/215575648-362aeef6-7e51-4c4b-bb31-1edad8cb8883.png)
+
+![mario_deluna_a_crew_of_space_travelers_crashed_on_a_dangerous_w_59e992e2-dde1-4376-b215-49d315a59a5c](https://user-images.githubusercontent.com/956212/215575717-8870f81b-5943-45f4-b2d5-d7152ed17c97.png)
+
