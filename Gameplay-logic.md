@@ -1,6 +1,4 @@
-# Gameplay logic
-
-## Basic description
+# Basic description
 
 * One gameplay session will last 20-30 minutes
 * While the time passes, different waves of enemy forces will attack the players position
@@ -13,7 +11,7 @@
 * The gameplay session is won if the end of the session is reached and the player has at least one defense system left
 * the gameplay session is lost if all defense systems of the player are destroyed
 
-## Challenges for the player
+# Challenges for the player
 
 * Place the right **turrets and traps at the right locations** (long range weapons can be positioned further away while a flamethrower should be close to the road where it can hit the enemies)
 * Keep track of using **special actions / skills** of your machines when they are available and their cool down / charge period has passed
