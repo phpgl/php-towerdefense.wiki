@@ -17,5 +17,5 @@
 * Place the right **turrets and traps at the right locations** (long range weapons can be positioned further away while a flamethrower should be close to the road where it can hit the enemies)
 * Keep track of using **special actions / skills** of your machines when they are available and their cool down / charge period has passed
 * Do not forget to **upgrade your turrets and traps** as their upgrade options get unlocked
-* Invest **gained research points** in the right research projects of your engineers
-* Use the time between attacks to repair your defense systems
+* Invest **gained research points** in the right **research projects** of your engineers
+* Use the time between attacks to **repair** your defense systems
