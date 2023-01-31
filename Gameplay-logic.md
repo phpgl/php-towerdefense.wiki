@@ -9,7 +9,8 @@
 * The locations where defense systems can be placed are strictly defined (the player can not freely place a turret anywhere on the terrain, only on certain locations / slots)
 * Existing defense systems can be dismantled to use the location for another system
 * The gameplay session is won if the end of the session is reached and the player has at least one defense system left
-* the gameplay session is lost if all defense systems of the player are destroyed
+* The gameplay session is lost if all defense systems of the player are destroyed
+* Existing defense systems can be repaired while they are not firing at enemies
 
 # Challenges for the player
 
@@ -17,3 +18,4 @@
 * Keep track of using **special actions / skills** of your machines when they are available and their cool down / charge period has passed
 * Do not forget to **upgrade your turrets and traps** as their upgrade options get unlocked
 * Invest **gained research points** in the right research projects of your engineers
+* Use the time between attacks to repair your defense systems
